@@ -9,4 +9,4 @@ By night: generative music, guitar pedals, small ecosystems.
 
 **Stack** · Python, TypeScript
 
-[LinkedIn](https://www.linkedin.com/in/federico-panopio-aa6974247)
+[CV](https://cv.srv1682087.hstgr.cloud) · [LinkedIn](https://www.linkedin.com/in/federico-panopio-aa6974247)
